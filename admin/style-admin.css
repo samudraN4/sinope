@@ -1,0 +1,96 @@
+/* style-admin.css */
+
+/* Variabel Warna */
+:root {
+    --sidebar-bg: #111827;
+    --sidebar-gradient: linear-gradient(45deg, #1e293b, #111827);
+    --sidebar-hover: #1f2937;
+    --accent-blue: #3b82f6;
+    --accent-red: #ef4444;
+    --text-main: #f3f4f6;
+    --text-muted: #9ca3af;
+    --body-bg: #f9fafb;
+}
+
+body { 
+    font-family: 'Inter', sans-serif; 
+    background-color: var(--body-bg); 
+    margin: 0;
+}
+
+/* --- SIDEBAR STYLING --- */
+.sidebar-wrapper {
+    min-width: 260px;
+    max-width: 260px;
+    background: var(--sidebar-bg);
+    color: var(--text-main);
+    transition: all 0.3s ease;
+    box-shadow: 4px 0 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+    min-height: 100vh;
+}
+
+.sidebar-header {
+    padding: 2rem 1.5rem;
+    background: var(--sidebar-gradient);
+    border-bottom: 1px solid #1f2937;
+}
+
+.admin-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.admin-status {
+    width: 8px;
+    height: 8px;
+    background: #10b981;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.nav-category {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #6b7280;
+    padding: 1.5rem 1.5rem 0.5rem;
+    font-weight: 700;
+}
+
+.sidebar .nav-link {
+    color: var(--text-muted);
+    padding: 0.8rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 500;
+    transition: all 0.2s;
+    border-left: 4px solid transparent;
+    text-decoration: none;
+}
+
+.sidebar .nav-link i { font-size: 1.1rem; }
+
+.sidebar .nav-link:hover, .sidebar .nav-link.active {
+    color: #ffffff;
+    background: var(--sidebar-hover);
+    border-left-color: var(--accent-blue);
+}
+
+.sidebar .nav-link.text-danger:hover {
+    background: #450a0a;
+    border-left-color: var(--accent-red);
+}
+
+/* --- CONTENT AREA STYLING --- */
+.main-content { padding: 2.5rem; width: 100%; }
+.card { border: none; border-radius: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+.hero-preview-img { 
+    width: 120px; 
+    height: 68px; 
+    object-fit: cover; 
+    border-radius: 8px; 
+    border: 1px solid #e5e7eb; 
+}
